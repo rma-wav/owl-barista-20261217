@@ -1,0 +1,1 @@
+{"description":"A tiny sleepy owl barista pouring steamed milk into a mug, revealing a hilariously crooked latte-art heart, drawn from code as one PNG.","license":"MIT","name":"owl-barista-20261217","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
